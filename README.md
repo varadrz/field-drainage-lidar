@@ -31,7 +31,6 @@ Surface waterlogging and drainage congestion are primary drivers of crop failure
 ## 🖼️ Dashboard & Application Showcase
 
 ### 🎬 Product Video Demonstration
-<video src="
 
 https://github.com/user-attachments/assets/f8104171-e531-4bbf-ab29-509bd0ae931e
 
