@@ -1,0 +1,1 @@
+Built Field Drainage Using LiDAR — drop a .LAS, .LAZ, or .TIF elevation scan and get bare-earth DTM filtering, waterlogging risk pockets, 3D terrain meshes, and optimal gravity drainage routes in EPSG:32644.

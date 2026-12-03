@@ -30,6 +30,13 @@ Surface waterlogging and drainage congestion are primary drivers of crop failure
 
 ## 🖼️ Dashboard & Application Showcase
 
+### 🎬 Product Video Demonstration
+<video src="brag-output/brag.mp4" poster="brag-output/brag.jpg" controls width="100%"></video>
+
+> 📺 **[Watch / Download Demo Video (MP4)](brag-output/brag.mp4)**
+
+---
+
 ### 1. Multi-Layer Interactive GIS Viewport
 *Composite view featuring bare-earth DTM, extracted open ditches & bridged culverts, ponding waterlogging zones, and recommended least-cost gravity trenches.*
 
